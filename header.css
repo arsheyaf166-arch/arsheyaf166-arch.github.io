@@ -1,0 +1,93 @@
+/* =========================================
+   1. HEADER
+========================================= */
+
+.header {
+    position: relative;
+    z-index: 1;
+
+    background-color: rgba(21, 28, 25, 0.85);
+    backdrop-filter: blur(8px);
+
+    height: 90px;
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 60px;
+}
+
+
+/* =========================================
+   2. LOGO
+========================================= */
+
+.header h1 {
+    font-size: 24px;
+    color: #F5F5F5;
+    margin: 0;
+}
+
+
+/* =========================================
+   3. NAVIGATION
+========================================= */
+
+.list {
+    flex: 1;
+}
+
+.list ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 30px;
+
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+
+/* =========================================
+   4. NAVIGATION LINKS
+========================================= */
+
+.list a {
+    color: #F5F5F5;
+    text-decoration: none;
+    font-size: 16px;
+
+    transition: color 0.3s ease;
+}
+
+.list a:hover {
+    color: #00D084;
+}
+
+
+/* =========================================
+   5. RESPONSIVE HEADER
+========================================= */
+
+@media (max-width: 768px) {
+    .header {
+        padding: 0 20px;
+        height: auto;
+        min-height: 80px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .list ul {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .list a {
+        font-size: 14px;
+    }
+}

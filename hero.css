@@ -1,0 +1,162 @@
+/* =========================================
+   1. HERO SECTION
+========================================= */
+
+.hero {
+    position: relative;
+    z-index: 1;
+
+    min-height: 85vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 60px 10%;
+    gap: 60px;
+
+    background-color: transparent;
+}
+
+
+/* =========================================
+   2. HERO CONTENT
+========================================= */
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-subtitle {
+    color: #00D084;
+    font-size: 14px;
+    letter-spacing: 3px;
+}
+
+.hero-content h1 {
+    font-size: 56px;
+    margin: 15px 0;
+    color: #F5F5F5;
+}
+
+.hero-content h1 span {
+    color: #00D084;
+}
+
+.hero-content h2 {
+    font-size: 28px;
+    color: #B5C5BE;
+}
+
+.hero-description {
+    color: #A0AAA5;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 500px;
+}
+
+
+/* =========================================
+   3. HERO BUTTONS
+========================================= */
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.hero-buttons a {
+    padding: 13px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.btn-primary {
+    background-color: #00D084;
+    color: #000;
+}
+
+.btn-secondary {
+    border: 1px solid #00D084;
+    color: #00D084;
+}
+
+.btn-primary:hover {
+    background-color: #00A86B;
+}
+
+.btn-secondary:hover {
+    background-color: #00D084;
+    color: #000;
+}
+
+
+/* =========================================
+   4. HERO IMAGE
+========================================= */
+
+.hero-image img {
+    display: block;
+
+    width: 350px;
+    height: 420px;
+
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+
+/* =========================================
+   5. RESPONSIVE HERO
+========================================= */
+
+@media (max-width: 900px) {
+    .hero {
+        gap: 35px;
+        padding: 50px 6%;
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .hero-image img {
+        width: 280px;
+        height: 350px;
+    }
+}
+
+@media (max-width: 650px) {
+    .hero {
+        min-height: auto;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        padding: 70px 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-content h2 {
+        font-size: 23px;
+    }
+
+    .hero-description {
+        margin: 0 auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image img {
+        width: min(100%, 300px);
+        height: auto;
+        aspect-ratio: 5 / 6;
+    }
+}

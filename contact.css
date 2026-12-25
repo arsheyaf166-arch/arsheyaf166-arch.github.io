@@ -1,0 +1,72 @@
+.contact {
+    padding: 120px 10%;
+    background-color: #0F1512;
+    text-align: center;
+}
+
+.contact-content {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.contact .section-subtitle {
+    color: #00D084;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.contact h2 {
+    color: #F5F5F5;
+    font-size: 42px;
+    margin: 20px 0;
+}
+
+.contact h2 span {
+    color: #00D084;
+}
+
+.contact-description {
+    color: #A0AAA5;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+/* Email Button */
+
+.contact-button {
+    display: inline-block;
+    padding: 14px 30px;
+
+    background-color: #00D084;
+    color: #080D0B;
+
+    text-decoration: none;
+    border-radius: 8px;
+
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.contact-button:hover {
+    background-color: #00A86B;
+    transform: translateY(-4px);
+}
+
+/* Social Links */
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.social-links a {
+    color: #A0AAA5;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #00D084;
+}
